@@ -15,6 +15,7 @@ sudo apt-get dist-upgrade -y
 The following section is taken in part from the official docker installation guide which you can read [here](https://docs.docker.com/engine/installation/linux/docker-ce/debian/#install-using-the-repository).
 
 ```sh
+curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -
 echo "deb [arch=armhf] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list # Add the docker repo
 sudo apt-get update # Refresh the package list
 sudo apt-get install -y docker-ce # Install docker
